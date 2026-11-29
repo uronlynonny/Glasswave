@@ -1,11 +1,11 @@
 {
-  "lastTime": 1795966677,
+  "lastTime": 1795990804,
   "totals": {
-    "visits": 197,
-    "siteDownloads": 68,
-    "apk": 610
+    "visits": 198,
+    "siteDownloads": 69,
+    "apk": 613
   },
-  "apkTotal": 573,
+  "apkTotal": 576,
   "hours": [
     {
       "t": 1792763089,
@@ -4050,9 +4050,15 @@
       "v": 2,
       "d": 1,
       "a": 5
+    },
+    {
+      "t": 1795996509,
+      "v": 1,
+      "d": 1,
+      "a": 3
     }
   ],
-  "updated": 1795973804,
+  "updated": 1795996509,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4499,7 +4505,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1795955404,
+  "lastActiveTime": 1795995210,
   "activeIds": {
     "2026-10-25": {
       "w": [
@@ -5276,13 +5282,16 @@
       "a": [
         "0a6e7c5e-aa64-4a88-bf6f-69df9b29cbc5",
         "36d58cc1-c393-490b-9440-241580552d0a",
+        "7068fc13-e004-4b2d-b8ad-3392d166504f",
         "7509c794-d498-4a38-b3b4-fa04b71596e0",
         "8573979e-f1a4-4db1-aefb-e282d072b2f4",
         "894fe25c-89c6-4597-96a5-c84b9051d013",
         "8a32c02f-e5ff-4aaa-8ca5-c51b5d10128f",
         "a76d1dca-1882-4592-ab34-fbb56ab510b2",
+        "b40577e8-17f8-4460-839e-0cef28e7acc4",
         "b4398ef5-3f50-4e75-b93d-e79fb2ab9ec1",
-        "db8a2dcf-1956-45be-89a6-5b02f9c6e23b"
+        "db8a2dcf-1956-45be-89a6-5b02f9c6e23b",
+        "dc31ecd0-296d-4ab2-bec3-c44146ffebd2"
       ],
       "w": [
         "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
@@ -5293,15 +5302,15 @@
   },
   "active": {
     "today": {
-      "a": 9,
+      "a": 12,
       "w": 3
     },
     "week": {
-      "a": 38,
+      "a": 39,
       "w": 9
     },
     "month": {
-      "a": 127,
+      "a": 128,
       "w": 39
     },
     "daily": [
@@ -5452,7 +5461,7 @@
       },
       {
         "d": "2026-11-29",
-        "a": 9,
+        "a": 12,
         "w": 3
       }
     ]
