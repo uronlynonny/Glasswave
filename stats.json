@@ -1,11 +1,11 @@
 {
-  "lastTime": 1795891545,
+  "lastTime": 1795891605,
   "totals": {
     "visits": 195,
     "siteDownloads": 67,
-    "apk": 598
+    "apk": 600
   },
-  "apkTotal": 561,
+  "apkTotal": 563,
   "hours": [
     {
       "t": 1792763089,
@@ -4032,9 +4032,15 @@
       "v": 3,
       "d": 1,
       "a": 4
+    },
+    {
+      "t": 1795911788,
+      "v": 0,
+      "d": 0,
+      "a": 2
     }
   ],
-  "updated": 1795891604,
+  "updated": 1795911788,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4481,17 +4487,8 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1795891518,
+  "lastActiveTime": 1795908385,
   "activeIds": {
-    "2026-10-24": {
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "492df51f-8bc9-42f9-8665-21ceb3f4b2ef"
-      ],
-      "a": [
-        "36d58cc1-c393-490b-9440-241580552d0a"
-      ]
-    },
     "2026-10-25": {
       "w": [
         "1acf6e0b-6faa-44ef-aab2-085f9b135094",
@@ -5253,6 +5250,7 @@
         "1f04002d-50da-4be5-9b07-e698eae17b5f",
         "36d58cc1-c393-490b-9440-241580552d0a",
         "8573979e-f1a4-4db1-aefb-e282d072b2f4",
+        "867dafdb-7380-46b2-b3c1-053fc99ac409",
         "b3503594-49f1-4676-bcaf-ebba16df8988",
         "b40577e8-17f8-4460-839e-0cef28e7acc4",
         "dc31ecd0-296d-4ab2-bec3-c44146ffebd2",
@@ -5265,16 +5263,16 @@
   },
   "active": {
     "today": {
-      "a": 8,
-      "w": 1
+      "a": 0,
+      "w": 0
     },
     "week": {
-      "a": 38,
-      "w": 9
+      "a": 32,
+      "w": 8
     },
     "month": {
-      "a": 125,
-      "w": 40
+      "a": 122,
+      "w": 39
     },
     "daily": [
       {
@@ -5424,7 +5422,7 @@
       },
       {
         "d": "2026-11-28",
-        "a": 8,
+        "a": 9,
         "w": 1
       }
     ]
