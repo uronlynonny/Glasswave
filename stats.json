@@ -1,11 +1,11 @@
 {
-  "lastTime": 1795891605,
+  "lastTime": 1795911789,
   "totals": {
     "visits": 195,
     "siteDownloads": 67,
-    "apk": 600
+    "apk": 605
   },
-  "apkTotal": 563,
+  "apkTotal": 568,
   "hours": [
     {
       "t": 1792763089,
@@ -4038,9 +4038,15 @@
       "v": 0,
       "d": 0,
       "a": 2
+    },
+    {
+      "t": 1795941164,
+      "v": 0,
+      "d": 0,
+      "a": 5
     }
   ],
-  "updated": 1795911788,
+  "updated": 1795941164,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4487,7 +4493,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1795908385,
+  "lastActiveTime": 1795931091,
   "activeIds": {
     "2026-10-25": {
       "w": [
@@ -5259,27 +5265,34 @@
       "w": [
         "7e1f835a-166e-4035-ab5f-9e99dbfa1633"
       ]
+    },
+    "2026-11-29": {
+      "a": [
+        "0a6e7c5e-aa64-4a88-bf6f-69df9b29cbc5",
+        "36d58cc1-c393-490b-9440-241580552d0a",
+        "894fe25c-89c6-4597-96a5-c84b9051d013",
+        "8a32c02f-e5ff-4aaa-8ca5-c51b5d10128f"
+      ],
+      "w": [
+        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
+        "ed231edb-5cff-47a4-b2b3-7a9b3b6c8355"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 0,
-      "w": 0
+      "a": 4,
+      "w": 2
     },
     "week": {
-      "a": 32,
-      "w": 8
+      "a": 34,
+      "w": 9
     },
     "month": {
-      "a": 122,
+      "a": 124,
       "w": 39
     },
     "daily": [
-      {
-        "d": "2026-10-30",
-        "a": 10,
-        "w": 8
-      },
       {
         "d": "2026-10-31",
         "a": 12,
@@ -5424,6 +5437,11 @@
         "d": "2026-11-28",
         "a": 9,
         "w": 1
+      },
+      {
+        "d": "2026-11-29",
+        "a": 4,
+        "w": 2
       }
     ]
   },
