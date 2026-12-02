@@ -1,11 +1,11 @@
 {
-  "lastTime": 1796082838,
+  "lastTime": 1796189994,
   "totals": {
-    "visits": 201,
+    "visits": 205,
     "siteDownloads": 70,
-    "apk": 623
+    "apk": 627
   },
-  "apkTotal": 586,
+  "apkTotal": 590,
   "hours": [
     {
       "t": 1792763089,
@@ -4074,9 +4074,15 @@
       "v": 1,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1796200889,
+      "v": 4,
+      "d": 0,
+      "a": 4
     }
   ],
-  "updated": 1796121356,
+  "updated": 1796200889,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4523,28 +4529,8 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796120837,
+  "lastActiveTime": 1796198209,
   "activeIds": {
-    "2026-10-27": {
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "492df51f-8bc9-42f9-8665-21ceb3f4b2ef",
-        "65d60d6b-a971-45bc-a69e-ee9e81d656a6",
-        "78393cde-4d45-4569-8866-e35b8867255e",
-        "d8dfbeea-6046-4a55-beb1-39a0e683240f"
-      ],
-      "a": [
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "38b9add3-f91a-43b1-8937-5515d6e64e25",
-        "6473fd71-fcee-4b9f-be26-4db7308bb3e1",
-        "69bb0599-6136-4287-8044-abbd687c7a08",
-        "7b35404e-f47e-417d-b856-13d2e544ae4f",
-        "9f848eb9-d484-46e1-844b-c1ed152765f0",
-        "a3a2b17d-a6df-4656-998d-0eb8edd86e1b",
-        "b2db98c7-4f60-4555-b25f-63d597799d89",
-        "c99a549d-51a7-43c3-9c24-2ce001713605"
-      ]
-    },
     "2026-10-28": {
       "a": [
         "0781cb68-6bbb-4118-bf96-987353fc022d",
@@ -5311,29 +5297,38 @@
         "6e949a65-80a1-4177-b071-c7066ee5b105",
         "70413419-8c9c-4962-ad9f-c281799d5d1d",
         "8573979e-f1a4-4db1-aefb-e282d072b2f4",
-        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b"
+        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "dc31ecd0-296d-4ab2-bec3-c44146ffebd2"
+      ]
+    },
+    "2026-12-02": {
+      "a": [
+        "184148ec-8bf5-4b8c-b520-34b852ae7a56",
+        "36d58cc1-c393-490b-9440-241580552d0a",
+        "6e949a65-80a1-4177-b071-c7066ee5b105",
+        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
+      ],
+      "w": [
+        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
+        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 6,
-      "w": 1
+      "a": 5,
+      "w": 2
     },
     "week": {
-      "a": 41,
+      "a": 39,
       "w": 7
     },
     "month": {
-      "a": 127,
-      "w": 37
+      "a": 121,
+      "w": 36
     },
     "daily": [
-      {
-        "d": "2026-11-02",
-        "a": 13,
-        "w": 3
-      },
       {
         "d": "2026-11-03",
         "a": 12,
@@ -5476,8 +5471,13 @@
       },
       {
         "d": "2026-12-01",
-        "a": 6,
+        "a": 7,
         "w": 1
+      },
+      {
+        "d": "2026-12-02",
+        "a": 5,
+        "w": 2
       }
     ]
   },
