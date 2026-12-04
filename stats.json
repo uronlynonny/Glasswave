@@ -1,5 +1,5 @@
 {
-  "lastTime": 1796386730,
+  "lastTime": 1796402969,
   "totals": {
     "visits": 205,
     "siteDownloads": 70,
@@ -4098,9 +4098,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1796427870,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1796402968,
+  "updated": 1796427870,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4547,7 +4553,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796401033,
+  "lastActiveTime": 1796426368,
   "activeIds": {
     "2026-10-30": {
       "w": [
@@ -5310,8 +5316,10 @@
         "36d58cc1-c393-490b-9440-241580552d0a",
         "565658e3-74a0-429e-8030-8db590145871",
         "867dafdb-7380-46b2-b3c1-053fc99ac409",
+        "b40577e8-17f8-4460-839e-0cef28e7acc4",
         "c4b9e5f5-2762-409c-a124-51e11200371d",
         "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "db8a2dcf-1956-45be-89a6-5b02f9c6e23b",
         "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
       ],
       "w": [
@@ -5325,7 +5333,7 @@
   },
   "active": {
     "today": {
-      "a": 8,
+      "a": 10,
       "w": 5
     },
     "week": {
@@ -5484,7 +5492,7 @@
       },
       {
         "d": "2026-12-04",
-        "a": 8,
+        "a": 10,
         "w": 5
       }
     ]
