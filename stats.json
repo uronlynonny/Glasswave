@@ -1,11 +1,11 @@
 {
-  "lastTime": 1796189994,
+  "lastTime": 1796386730,
   "totals": {
     "visits": 205,
     "siteDownloads": 70,
-    "apk": 635
+    "apk": 636
   },
-  "apkTotal": 598,
+  "apkTotal": 599,
   "hours": [
     {
       "t": 1792763089,
@@ -4092,9 +4092,15 @@
       "v": 0,
       "d": 0,
       "a": 5
+    },
+    {
+      "t": 1796402968,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1796370134,
+  "updated": 1796402968,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4541,7 +4547,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796367699,
+  "lastActiveTime": 1796401033,
   "activeIds": {
     "2026-10-30": {
       "w": [
@@ -5302,23 +5308,29 @@
         "0a6e7c5e-aa64-4a88-bf6f-69df9b29cbc5",
         "184148ec-8bf5-4b8c-b520-34b852ae7a56",
         "36d58cc1-c393-490b-9440-241580552d0a",
+        "565658e3-74a0-429e-8030-8db590145871",
+        "867dafdb-7380-46b2-b3c1-053fc99ac409",
+        "c4b9e5f5-2762-409c-a124-51e11200371d",
         "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
         "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
       ],
       "w": [
         "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "7e1f835a-166e-4035-ab5f-9e99dbfa1633"
+        "5314926c-62ca-4c50-98d6-e2455e0df570",
+        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
+        "d8dfbeea-6046-4a55-beb1-39a0e683240f",
+        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 5,
-      "w": 2
+      "a": 8,
+      "w": 5
     },
     "week": {
-      "a": 33,
-      "w": 5
+      "a": 34,
+      "w": 6
     },
     "month": {
       "a": 117,
@@ -5472,8 +5484,8 @@
       },
       {
         "d": "2026-12-04",
-        "a": 5,
-        "w": 2
+        "a": 8,
+        "w": 5
       }
     ]
   },
