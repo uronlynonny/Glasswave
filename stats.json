@@ -1,5 +1,5 @@
 {
-  "lastTime": 1796492811,
+  "lastTime": 1796511574,
   "totals": {
     "visits": 210,
     "siteDownloads": 73,
@@ -4122,9 +4122,15 @@
       "v": 1,
       "d": 1,
       "a": 6
+    },
+    {
+      "t": 1796528827,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1796511572,
+  "updated": 1796528827,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4571,33 +4577,8 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796501207,
+  "lastActiveTime": 1796518603,
   "activeIds": {
-    "2026-10-31": {
-      "a": [
-        "12eb59e5-62aa-40ac-bc7d-f146ab2df32e",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "6e949a65-80a1-4177-b071-c7066ee5b105",
-        "7b35404e-f47e-417d-b856-13d2e544ae4f",
-        "830dc151-c582-462d-9b17-dde3cd1b4732",
-        "924ee2ad-b7fd-4d49-b424-323e0fdd5fac",
-        "97b14727-911d-4245-9d38-1ef73d84dcf8",
-        "a3b43913-5cfb-4dd6-a1d1-12aadc0f7385",
-        "a664a45f-fb32-4f31-b410-1755a0fc851f",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "dd6e71af-8c19-47d5-b446-82598c3cd952",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
-      ],
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "2a848675-70c3-4873-b782-4c8b84806638",
-        "2cde5f08-41b5-47f3-8920-6cc59cb3c0a8",
-        "605bc803-fdae-4a29-a0fe-e44314568a78",
-        "65d60d6b-a971-45bc-a69e-ee9e81d656a6",
-        "78393cde-4d45-4569-8866-e35b8867255e",
-        "d8dfbeea-6046-4a55-beb1-39a0e683240f"
-      ]
-    },
     "2026-11-01": {
       "w": [
         "1acf6e0b-6faa-44ef-aab2-085f9b135094",
@@ -5357,27 +5338,27 @@
         "a8b15d79-9fbf-4028-b547-fd7eb4f422b0",
         "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
       ]
+    },
+    "2026-12-06": {
+      "a": [
+        "7aba9bcc-0aaa-4552-bb96-92c42d674b70"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 24,
-      "w": 4
+      "a": 1,
+      "w": 0
     },
     "week": {
-      "a": 46,
+      "a": 42,
       "w": 7
     },
     "month": {
-      "a": 127,
+      "a": 125,
       "w": 36
     },
     "daily": [
-      {
-        "d": "2026-11-06",
-        "a": 9,
-        "w": 2
-      },
       {
         "d": "2026-11-07",
         "a": 11,
@@ -5522,6 +5503,11 @@
         "d": "2026-12-05",
         "a": 24,
         "w": 4
+      },
+      {
+        "d": "2026-12-06",
+        "a": 1,
+        "w": 0
       }
     ]
   },
