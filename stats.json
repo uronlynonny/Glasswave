@@ -1,11 +1,11 @@
 {
-  "lastTime": 1796593434,
+  "lastTime": 1796641487,
   "totals": {
-    "visits": 213,
-    "siteDownloads": 75,
-    "apk": 653
+    "visits": 215,
+    "siteDownloads": 77,
+    "apk": 657
   },
-  "apkTotal": 616,
+  "apkTotal": 620,
   "hours": [
     {
       "t": 1792763089,
@@ -4146,9 +4146,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1796655487,
+      "v": 2,
+      "d": 2,
+      "a": 4
     }
   ],
-  "updated": 1796613218,
+  "updated": 1796655487,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4595,7 +4601,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796603372,
+  "lastActiveTime": 1796649816,
   "activeIds": {
     "2026-11-02": {
       "a": [
@@ -5355,23 +5361,38 @@
     },
     "2026-12-07": {
       "a": [
+        "0a6e7c5e-aa64-4a88-bf6f-69df9b29cbc5",
+        "0d6f6d0d-eefd-4057-b82b-5bb98c15b7b0",
+        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
+        "184148ec-8bf5-4b8c-b520-34b852ae7a56",
         "36d58cc1-c393-490b-9440-241580552d0a",
+        "493fe304-2184-4fe7-82ba-a122db8e5e3c",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "7aba9bcc-0aaa-4552-bb96-92c42d674b70"
+        "6e949a65-80a1-4177-b071-c7066ee5b105",
+        "7aba9bcc-0aaa-4552-bb96-92c42d674b70",
+        "8573979e-f1a4-4db1-aefb-e282d072b2f4",
+        "9eca4f31-9444-4f04-9efb-ef119d06f154",
+        "fe6f1fee-f981-4544-8d14-f9c482b81c14"
+      ],
+      "w": [
+        "44413ebe-769e-4160-b36a-b2a927d97a57",
+        "5314926c-62ca-4c50-98d6-e2455e0df570",
+        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
+        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 3,
-      "w": 0
+      "a": 12,
+      "w": 4
     },
     "week": {
-      "a": 40,
+      "a": 43,
       "w": 8
     },
     "month": {
-      "a": 125,
+      "a": 128,
       "w": 36
     },
     "daily": [
@@ -5522,8 +5543,8 @@
       },
       {
         "d": "2026-12-07",
-        "a": 3,
-        "w": 0
+        "a": 12,
+        "w": 4
       }
     ]
   },
