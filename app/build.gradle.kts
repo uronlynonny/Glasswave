@@ -12,8 +12,8 @@ android {
         applicationId = "com.glasswave.player"
         minSdk = 26
         targetSdk = 35
-        versionCode = 80
-        versionName = "0.18.44"
+        versionCode = 81
+        versionName = "0.18.45"
         // Only English text from libraries; keeps the APK small.
         resourceConfigurations += "en"
     }

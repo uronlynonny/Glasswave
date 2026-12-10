@@ -40,9 +40,11 @@ import org.json.JSONObject
  * (service.json, on the main branch). Every copy reads it when it starts and every few minutes:
  *
  *   { "available": false, "message": "Service unavailable until further notice",
+ *     "devices": { "android": true, "desktop": false },
  *     "min_version": { "android": "0.18.44", "desktop": "1.2.68" } }
  *
  * - "available": false: the app shows [message] instead of itself and nothing plays.
+ * - "devices": the same, for phones ("android") or computers ("desktop") only (from 0.18.45 / 1.2.69).
  * - "min_version": copies older than this (for this kind of device) show [message] too, until updated.
  * - All optional; no file at all means everything is on.
  *
@@ -81,28 +83,55 @@ object ServiceStatus {
         }
     }
 
-    /** Asks again now (the screen's "Try again"). */
-    fun recheck(device: String) { scope.launch { refresh(device) } }
+    /** Asks again now (the app was opened, or "Check for updates" on the notice). */
+    fun recheck(device: String) { if (prefs != null) scope.launch { refresh(device) } }
+
+    /**
+     * Where the switch file is read from, tried in turn: some networks block one address (mobile
+     * data often can't reach raw.githubusercontent.com), so the same file comes from GitHub's API
+     * (which the update check already uses) and from a public mirror too.
+     */
+    private val sources = listOf(
+        "$URL?m=%d" to null,
+        "https://api.github.com/repos/uronlynonny/Glasswave/contents/service.json?ref=main" to "application/vnd.github.raw",
+        "https://cdn.jsdelivr.net/gh/uronlynonny/Glasswave@main/service.json?m=%d" to null,
+    )
 
     private fun refresh(device: String) {
-        runCatching {
-            // The minute in the address, so a switch doesn't wait on old copies kept along the way.
-            val req = Request.Builder().url("$URL?m=${System.currentTimeMillis() / 60_000}").header("Cache-Control", "no-cache").build()
-            YtRepo.http.newCall(req).execute().use { r ->
-                when {
-                    // No switch file at all: everything is on.
-                    r.code == 404 -> set(true, DEFAULT_MESSAGE)
-                    r.isSuccessful -> {
-                        val o = JSONObject(r.body?.string() ?: return)
-                        val msg = o.optString("message").trim().ifEmpty { DEFAULT_MESSAGE }
-                        val min = o.optJSONObject("min_version")?.optString(device)?.trim().orEmpty()
-                        val tooOld = min.isNotEmpty() && older(Updater.currentVersion(), min)
-                        set(o.optBoolean("available", true) && !tooOld, msg)
+        // The minute in the address, so a switch doesn't wait on old copies kept along the way.
+        val minute = System.currentTimeMillis() / 60_000
+        for ((address, accept) in sources) {
+            val result = runCatching {
+                val req = Request.Builder().url(address.replace("%d", minute.toString())).header("Cache-Control", "no-cache")
+                    .apply { accept?.let { header("Accept", it) } }.build()
+                YtRepo.http.newCall(req).execute().use { r ->
+                    when {
+                        // No switch file at all: everything is on.
+                        r.code == 404 -> { set(true, DEFAULT_MESSAGE); true }
+                        r.isSuccessful -> { apply(JSONObject(r.body?.string().orEmpty()), device); true }
+                        else -> throw java.io.IOException("$address replied ${r.code}")
                     }
-                    // Anything else (no internet, GitHub busy): keep what it last heard.
                 }
             }
+            if (result.getOrNull() == true) {
+                prefs?.edit()?.putLong("last_ok", System.currentTimeMillis())?.remove("last_error")?.apply()
+                return
+            }
+            result.exceptionOrNull()?.let { e ->
+                android.util.Log.w("Glasswave", "Service switch: couldn't read ${address.substringBefore('?')}", e)
+                prefs?.edit()?.putString("last_error", "${address.substringBefore('?')}: ${e.javaClass.simpleName} ${e.message.orEmpty()}".take(300))?.apply()
+            }
         }
+        // None answered (no internet): keep what it last heard.
+    }
+
+    private fun apply(o: JSONObject, device: String) {
+        val msg = o.optString("message").trim().ifEmpty { DEFAULT_MESSAGE }
+        // Phones and computers can be switched on and off on their own: "devices": {"android": false}.
+        val deviceOn = o.optJSONObject("devices")?.takeIf { it.has(device) }?.optBoolean(device, true) ?: true
+        val min = o.optJSONObject("min_version")?.optString(device)?.trim().orEmpty()
+        val tooOld = min.isNotEmpty() && older(Updater.currentVersion(), min)
+        set(o.optBoolean("available", true) && deviceOn && !tooOld, msg)
     }
 
     private fun set(on: Boolean, msg: String) {

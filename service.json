@@ -1,5 +1,6 @@
 {
   "available": true,
   "message": "Service unavailable until further notice",
+  "devices": { "android": true, "desktop": false },
   "min_version": { "desktop": "999.0.0" }
 }

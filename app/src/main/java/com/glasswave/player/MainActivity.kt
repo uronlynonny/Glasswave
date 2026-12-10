@@ -23,6 +23,12 @@ class MainActivity : ComponentActivity() {
     private val askNotifications =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
 
+    // Opening the app: ask nonny dev's service switch again (see ServiceStatus).
+    override fun onStart() {
+        super.onStart()
+        ServiceStatus.recheck("android")
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (!Integrity.ok(this)) {
