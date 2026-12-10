@@ -278,6 +278,8 @@ internal fun startUp() {
     boot("Jam.init") { Jam.init(ctx) }
     boot("AudioOutput.init") { AudioOutput.init(ctx) }
     boot("Updater.init") { Updater.init(ctx) }
+    // nonny dev's service switch (see ServiceStatus). Automated checks skip it, unless asked to test it.
+    ServiceStatus.init(ctx, "desktop", skip = Os.isTestRun && System.getProperty("gw.serviceCheck") == null)
     boot("Profile.init") { Profile.init(ctx) }
     boot("Profile.refresh") { Profile.refresh() }
     // Saved song matches: read in the background (about 0.15 s), so the window opens sooner.
@@ -341,6 +343,13 @@ fun main(args: Array<String>) {
         val ps = remember { PlayerState().also { p -> boot("player") { p.connect(); GlobalKeys.start(p); OtherAudio.start(p) } } }
         // The keyboard's media keys go to Glasswave while it has a song loaded.
         LaunchedEffect(ps.hasItem) { GlobalKeys.mediaKeys(ps.hasItem) }
+        // Service switched off: nothing plays, not from the mini player, the tray or the media keys either.
+        LaunchedEffect(ServiceStatus.available) {
+            while (!ServiceStatus.available) {
+                if (ps.playing) ps.pause()
+                kotlinx.coroutines.delay(1_000)
+            }
+        }
         val vm = remember { MainViewModel() }
         remember { System.getProperty("gw.memScript")?.let { MemScript.start(ps, vm, File(it)) } }
         val quit = ::exitApplication

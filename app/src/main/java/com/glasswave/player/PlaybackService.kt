@@ -261,6 +261,14 @@ class PlaybackService : MediaSessionService() {
     private val saver = Executors.newSingleThreadExecutor()
     private var cacheFactory: CacheDataSource.Factory? = null
     private val main = Handler(Looper.getMainLooper())
+
+    /** Service switched off (see ServiceStatus): nothing plays, from the notification or headphones either. */
+    private val serviceGuard = object : Runnable {
+        override fun run() {
+            session?.player?.let { p -> if (!ServiceStatus.available && p.playWhenReady) p.pause() }
+            main.postDelayed(this, 2_000)
+        }
+    }
     private val settingsListener: () -> Unit = { session?.player?.let { applySettings(it); maybeAutoplay(it); applyLevel(it); listenAhead(it); requalify(it) } }
 
     /* ---- The like button in the notification and on the lock screen ---- */
@@ -493,6 +501,8 @@ class PlaybackService : MediaSessionService() {
         applyTempo(player)
         // The speaker or headset picked in the player (see PhoneOutput); the mixing player follows too.
         PhoneOutput.init(this)
+        ServiceStatus.init(this, "android")
+        main.post(serviceGuard)
         outputListener = { d -> player.setPreferredAudioDevice(d); mixer?.setPreferredAudioDevice(d) }
         PhoneOutput.listeners += outputListener
         player.setPreferredAudioDevice(PhoneOutput.preferred())
@@ -1378,6 +1388,7 @@ class PlaybackService : MediaSessionService() {
     }
 
     override fun onDestroy() {
+        main.removeCallbacks(serviceGuard)
         main.removeCallbacks(saveNow)
         main.removeCallbacks(saveTick)
         session?.player?.let { LastPlayed.save(it); logPlay(it) }

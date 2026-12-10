@@ -11,6 +11,8 @@ class GlassApp : Application(), ImageLoaderFactory {
     override fun onCreate() {
         super.onCreate()
         Settings.init(this)
+        // nonny dev's service switch (see ServiceStatus).
+        ServiceStatus.init(this, "android")
         PhoneOutput.init(this)
         PlayingFrom.init(this)
         LastPlayed.init(this)

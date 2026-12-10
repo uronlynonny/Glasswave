@@ -71,6 +71,12 @@ import kotlinx.coroutines.launch
 
 @Composable
 fun App(vm: MainViewModel, ps: PlayerState, openInBrowser: (String) -> Unit, openEqualizer: () -> Unit) {
+    // Service switched off by nonny dev: only the notice (see ServiceStatus).
+    if (!ServiceStatus.available) {
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        ServiceOff("android") { Updater.install(ctx) }
+        return
+    }
     var full by remember { mutableStateOf(false) }
     // Back from the player: Home catches up with what you've been playing.
     LaunchedEffect(full) { if (!full && vm.tab == Tab.HOME && vm.stack.isEmpty()) vm.refreshHomeIfStale() }
