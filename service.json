@@ -1,4 +1,5 @@
 {
-  "available": false,
-  "message": "Service unavailable until further notice"
+  "available": true,
+  "message": "Service unavailable until further notice",
+  "min_version": { "desktop": "999.0.0" }
 }
