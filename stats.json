@@ -1,11 +1,11 @@
 {
-  "lastTime": 1796867674,
+  "lastTime": 1796918802,
   "totals": {
-    "visits": 224,
-    "siteDownloads": 80,
-    "apk": 674
+    "visits": 226,
+    "siteDownloads": 81,
+    "apk": 687
   },
-  "apkTotal": 637,
+  "apkTotal": 650,
   "hours": [
     {
       "t": 1792763089,
@@ -4182,9 +4182,15 @@
       "v": 3,
       "d": 1,
       "a": 8
+    },
+    {
+      "t": 1796946939,
+      "v": 2,
+      "d": 1,
+      "a": 13
     }
   ],
-  "updated": 1796884938,
+  "updated": 1796946939,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4631,7 +4637,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1796881101,
+  "lastActiveTime": 1796946149,
   "activeIds": {
     "2026-11-05": {
       "a": [
@@ -5402,28 +5408,40 @@
     "2026-12-10": {
       "a": [
         "02380644-a23b-4d29-ade1-c6712832511c",
+        "0781cb68-6bbb-4118-bf96-987353fc022d",
+        "1f2f7db7-51ac-4ab3-9cad-fc9ded89ced1",
+        "36d58cc1-c393-490b-9440-241580552d0a",
         "484be079-8542-42b1-a71a-f82b6cf45038",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
         "72e46ad2-53dc-44b7-8572-7c0b37c12712",
+        "7aba9bcc-0aaa-4552-bb96-92c42d674b70",
         "a3028599-e15f-415d-b235-9f8c198b1933",
+        "c3a91105-b7c7-413a-85f1-fb8481e7736e",
+        "c4b9e5f5-2762-409c-a124-51e11200371d",
         "cb03369c-6595-4596-8e37-fc2e318d8955",
         "d625671f-119b-49a2-b478-b7f844b838be",
+        "d977ba6d-0ed0-4050-b7ad-9695a5d92ea1",
         "f26e3a11-ef03-4fea-a5bd-bda93da47da3",
         "f69fb40a-5cb6-46da-be89-4a4b00c10bf1"
+      ],
+      "w": [
+        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
+        "5314926c-62ca-4c50-98d6-e2455e0df570",
+        "d8dfbeea-6046-4a55-beb1-39a0e683240f"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 9,
-      "w": 0
+      "a": 16,
+      "w": 3
     },
     "week": {
-      "a": 57,
+      "a": 60,
       "w": 8
     },
     "month": {
-      "a": 130,
+      "a": 132,
       "w": 29
     },
     "daily": [
@@ -5574,8 +5592,8 @@
       },
       {
         "d": "2026-12-10",
-        "a": 9,
-        "w": 0
+        "a": 16,
+        "w": 3
       }
     ]
   },
