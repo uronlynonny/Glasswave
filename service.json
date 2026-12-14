@@ -1,6 +1,7 @@
 {
   "available": true,
   "message": "Service unavailable until further notice",
-  "devices": { "android": true, "desktop": false },
-  "min_version": { "desktop": "999.0.0" }
+  "devices": { "android": true, "desktop": true },
+  "accounts": { "desktop": ["6c0d16346baf8744d55fd4c9478a1f7ced77459dc9b3e82621115c5db83da7ee"] },
+  "min_version": { "desktop": "1.2.70" }
 }
