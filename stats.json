@@ -1,11 +1,11 @@
 {
-  "lastTime": 1797446893,
+  "lastTime": 1797468621,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 738
+    "apk": 740
   },
-  "apkTotal": 701,
+  "apkTotal": 703,
   "hours": [
     {
       "t": 1792763089,
@@ -4248,9 +4248,15 @@
       "v": 0,
       "d": 0,
       "a": 3
+    },
+    {
+      "t": 1797490867,
+      "v": 0,
+      "d": 0,
+      "a": 2
     }
   ],
-  "updated": 1797468620,
+  "updated": 1797490867,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4697,7 +4703,7 @@
       "m": "\"The Real Slim Shady (Official Video - Clean Version)\" by Eminem wouldn't play (tried 4 times).\nERROR_CODE_PARSING_CONTAINER_MALFORMED\nP: Invalid integer size: 59{contentIsMalformed=true, dataType=1}\n\nXiaomi 2412DPC0AG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=eJO5HU_7_1w"
     }
   ],
-  "lastActiveTime": 1797466180,
+  "lastActiveTime": 1797475197,
   "activeIds": {
     "2026-11-12": {
       "a": [
@@ -5421,21 +5427,23 @@
     },
     "2026-12-17": {
       "a": [
-        "2eb7971e-50c2-4017-ae0c-3fa211ed2872"
+        "2eb7971e-50c2-4017-ae0c-3fa211ed2872",
+        "4aeafa74-4e6f-4b14-95f1-65e9b0056169",
+        "7b35404e-f47e-417d-b856-13d2e544ae4f"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 1,
+      "a": 3,
       "w": 0
     },
     "week": {
-      "a": 28,
+      "a": 29,
       "w": 4
     },
     "month": {
-      "a": 118,
+      "a": 119,
       "w": 14
     },
     "daily": [
@@ -5586,7 +5594,7 @@
       },
       {
         "d": "2026-12-17",
-        "a": 1,
+        "a": 3,
         "w": 0
       }
     ]
