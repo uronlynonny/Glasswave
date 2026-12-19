@@ -1,11 +1,11 @@
 {
-  "lastTime": 1797681062,
+  "lastTime": 1797699132,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 752
+    "apk": 753
   },
-  "apkTotal": 715,
+  "apkTotal": 716,
   "hours": [
     {
       "t": 1792763089,
@@ -4320,9 +4320,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1797711004,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1797699131,
+  "updated": 1797711004,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4773,7 +4779,7 @@
       "m": "\"Go to School\" by Masaka Kids Africana wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DHt5eR3WleI"
     }
   ],
-  "lastActiveTime": 1797698842,
+  "lastActiveTime": 1797706127,
   "activeIds": {
     "2026-11-14": {
       "w": [
@@ -5477,6 +5483,7 @@
         "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
       ],
       "w": [
+        "44413ebe-769e-4160-b36a-b2a927d97a57",
         "d8dfbeea-6046-4a55-beb1-39a0e683240f"
       ]
     }
@@ -5484,11 +5491,11 @@
   "active": {
     "today": {
       "a": 8,
-      "w": 1
+      "w": 2
     },
     "week": {
       "a": 27,
-      "w": 1
+      "w": 2
     },
     "month": {
       "a": 116,
@@ -5643,7 +5650,7 @@
       {
         "d": "2026-12-19",
         "a": 8,
-        "w": 1
+        "w": 2
       }
     ]
   },
