@@ -1,5 +1,5 @@
 {
-  "lastTime": 1797612242,
+  "lastTime": 1797627675,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
@@ -4296,9 +4296,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1797639401,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1797627673,
+  "updated": 1797639401,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4749,38 +4755,8 @@
       "m": "\"Go to School\" by Masaka Kids Africana wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DHt5eR3WleI"
     }
   ],
-  "lastActiveTime": 1797614057,
+  "lastActiveTime": 1797638885,
   "activeIds": {
-    "2026-11-13": {
-      "a": [
-        "0c0b839a-2d3f-45fa-9b8c-6a110a08fde3",
-        "12eb59e5-62aa-40ac-bc7d-f146ab2df32e",
-        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "5429ab51-c54a-4d18-b15e-3230a6a724b2",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "75c2a8ae-9c06-40ec-8d4c-0b7113af3e2b",
-        "7755badf-6ec2-495c-b6e3-bed2f9771817",
-        "8eb14b0a-8f47-4f63-80a1-1060f19d5c8a",
-        "9d8a5a6b-4704-42f5-ba7b-8b8d23c5369f",
-        "9eca4f31-9444-4f04-9efb-ef119d06f154",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "e21a3c44-819f-49c0-9e9e-6ef79de0d09f",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3",
-        "f7c66feb-e1f0-4ad2-a3a3-b5ee965c3749",
-        "fabc8a6a-2215-4ed6-8d18-725b7ac168ce"
-      ],
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "590bd8da-289d-44d1-85a9-157da40c51c1",
-        "82de3e97-5f29-4996-b544-4bf03dd09245",
-        "89c2540c-3836-4c46-b83c-bd2c8aeb5811",
-        "d8dfbeea-6046-4a55-beb1-39a0e683240f",
-        "df2ef566-6c5f-427e-9a78-d19fd70b36e0",
-        "ed231edb-5cff-47a4-b2b3-7a9b3b6c8355",
-        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
-      ]
-    },
     "2026-11-14": {
       "w": [
         "1198b599-9ca0-4009-a88c-8cf904951009",
@@ -5470,27 +5446,27 @@
         "dc31ecd0-296d-4ab2-bec3-c44146ffebd2",
         "fe6f1fee-f981-4544-8d14-f9c482b81c14"
       ]
+    },
+    "2026-12-19": {
+      "a": [
+        "91afffb2-d797-4603-83e0-d273c1d12b2d"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 7,
+      "a": 1,
       "w": 0
     },
     "week": {
-      "a": 26,
-      "w": 3
+      "a": 25,
+      "w": 0
     },
     "month": {
-      "a": 118,
+      "a": 114,
       "w": 14
     },
     "daily": [
-      {
-        "d": "2026-11-19",
-        "a": 9,
-        "w": 2
-      },
       {
         "d": "2026-11-20",
         "a": 16,
@@ -5634,6 +5610,11 @@
       {
         "d": "2026-12-18",
         "a": 7,
+        "w": 0
+      },
+      {
+        "d": "2026-12-19",
+        "a": 1,
         "w": 0
       }
     ]
