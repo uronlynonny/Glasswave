@@ -1,5 +1,5 @@
 {
-  "lastTime": 1797660103,
+  "lastTime": 1797681062,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
@@ -4314,9 +4314,15 @@
       "v": 0,
       "d": 0,
       "a": 3
+    },
+    {
+      "t": 1797699131,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1797681061,
+  "updated": 1797699131,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4767,7 +4773,7 @@
       "m": "\"Go to School\" by Masaka Kids Africana wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DHt5eR3WleI"
     }
   ],
-  "lastActiveTime": 1797680040,
+  "lastActiveTime": 1797698842,
   "activeIds": {
     "2026-11-14": {
       "w": [
