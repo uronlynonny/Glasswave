@@ -1,11 +1,11 @@
 {
-  "lastTime": 1797725709,
+  "lastTime": 1797746402,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 756
+    "apk": 759
   },
-  "apkTotal": 719,
+  "apkTotal": 722,
   "hours": [
     {
       "t": 1792763089,
@@ -4338,9 +4338,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1797763294,
+      "v": 0,
+      "d": 0,
+      "a": 3
     }
   ],
-  "updated": 1797741482,
+  "updated": 1797763294,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4793,9 +4799,13 @@
     {
       "t": 1797725709,
       "m": "\"Calling me back\" by Lambo4oe wouldn't play (tried 4 times).\nERROR_CODE_IO_BAD_HTTP_STATUS\ny: Response code: 403\n\nINFINIX Infinix X6525, Android 13, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=iEMc-mQrATY"
+    },
+    {
+      "t": 1797746402,
+      "m": "\"Love Songs (Remix)\" by Kaash Paige, 6LACK wouldn't play (tried 4 times).\nERROR_CODE_IO_BAD_HTTP_STATUS\ny: Response code: 403\n\nINFINIX Infinix X6525, Android 13, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=Xm6dN04-M58"
     }
   ],
-  "lastActiveTime": 1797735025,
+  "lastActiveTime": 1797763175,
   "activeIds": {
     "2026-11-15": {
       "a": [
@@ -5483,22 +5493,28 @@
       "a": [
         "1432f961-bccd-4d76-b6ec-e81d74f7783a",
         "1f2df885-1a6f-4d47-99a6-fd9426a88731",
+        "534f0e23-4721-4227-a17e-08a2251e5225",
         "867dafdb-7380-46b2-b3c1-053fc99ac409",
-        "9eca4f31-9444-4f04-9efb-ef119d06f154"
+        "9eca4f31-9444-4f04-9efb-ef119d06f154",
+        "ab4d708d-a44a-406d-8904-9e0f931f1dd3",
+        "c55d6c99-1bb7-47db-9f36-dbfa66771bbc"
+      ],
+      "w": [
+        "44413ebe-769e-4160-b36a-b2a927d97a57"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 4,
-      "w": 0
+      "a": 7,
+      "w": 1
     },
     "week": {
-      "a": 29,
+      "a": 32,
       "w": 2
     },
     "month": {
-      "a": 112,
+      "a": 114,
       "w": 12
     },
     "daily": [
@@ -5649,8 +5665,8 @@
       },
       {
         "d": "2026-12-20",
-        "a": 4,
-        "w": 0
+        "a": 7,
+        "w": 1
       }
     ]
   },
