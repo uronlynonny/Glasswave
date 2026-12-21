@@ -1,11 +1,11 @@
 {
-  "lastTime": 1797796525,
+  "lastTime": 1797808702,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 760
+    "apk": 762
   },
-  "apkTotal": 723,
+  "apkTotal": 725,
   "hours": [
     {
       "t": 1792763089,
@@ -4362,9 +4362,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1797829477,
+      "v": 0,
+      "d": 0,
+      "a": 2
     }
   ],
-  "updated": 1797808701,
+  "updated": 1797829477,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4823,24 +4829,8 @@
       "m": "\"Love Songs (Remix)\" by Kaash Paige, 6LACK wouldn't play (tried 4 times).\nERROR_CODE_IO_BAD_HTTP_STATUS\ny: Response code: 403\n\nINFINIX Infinix X6525, Android 13, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=Xm6dN04-M58"
     }
   ],
-  "lastActiveTime": 1797805881,
+  "lastActiveTime": 1797824247,
   "activeIds": {
-    "2026-11-15": {
-      "a": [
-        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "48a58487-d748-4501-af35-0a77bd3df207",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "7b35404e-f47e-417d-b856-13d2e544ae4f",
-        "894fe25c-89c6-4597-96a5-c84b9051d013",
-        "dc31ecd0-296d-4ab2-bec3-c44146ffebd2"
-      ],
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "5314926c-62ca-4c50-98d6-e2455e0df570",
-        "ed231edb-5cff-47a4-b2b3-7a9b3b6c8355"
-      ]
-    },
     "2026-11-16": {
       "a": [
         "0781cb68-6bbb-4118-bf96-987353fc022d",
@@ -5522,27 +5512,30 @@
       "w": [
         "44413ebe-769e-4160-b36a-b2a927d97a57"
       ]
+    },
+    "2026-12-21": {
+      "a": [
+        "0781cb68-6bbb-4118-bf96-987353fc022d",
+        "564eab64-238a-40d0-a0ee-869efc244f9c",
+        "7b35404e-f47e-417d-b856-13d2e544ae4f",
+        "ab4d708d-a44a-406d-8904-9e0f931f1dd3"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 9,
-      "w": 1
+      "a": 4,
+      "w": 0
     },
     "week": {
-      "a": 32,
+      "a": 31,
       "w": 2
     },
     "month": {
-      "a": 114,
+      "a": 112,
       "w": 12
     },
     "daily": [
-      {
-        "d": "2026-11-21",
-        "a": 12,
-        "w": 2
-      },
       {
         "d": "2026-11-22",
         "a": 14,
@@ -5687,6 +5680,11 @@
         "d": "2026-12-20",
         "a": 9,
         "w": 1
+      },
+      {
+        "d": "2026-12-21",
+        "a": 4,
+        "w": 0
       }
     ]
   },
