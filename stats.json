@@ -1,11 +1,11 @@
 {
-  "lastTime": 1797889013,
+  "lastTime": 1797909142,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 765
+    "apk": 766
   },
-  "apkTotal": 728,
+  "apkTotal": 729,
   "hours": [
     {
       "t": 1792763089,
@@ -4386,9 +4386,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1797938165,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1797909141,
+  "updated": 1797938165,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4855,7 +4861,7 @@
       "m": "\"Sweet Thang\" by Kaido Roberts wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nPHILIPS PHILIPS S6210, Android 13, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=SaAlNZua_hU"
     }
   ],
-  "lastActiveTime": 1797858642,
+  "lastActiveTime": 1797936654,
   "activeIds": {
     "2026-11-17": {
       "w": [
@@ -5524,15 +5530,26 @@
         "c4b9e5f5-2762-409c-a124-51e11200371d",
         "fe6f1fee-f981-4544-8d14-f9c482b81c14"
       ]
+    },
+    "2026-12-22": {
+      "a": [
+        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
+        "564eab64-238a-40d0-a0ee-869efc244f9c",
+        "6e949a65-80a1-4177-b071-c7066ee5b105",
+        "ab4d708d-a44a-406d-8904-9e0f931f1dd3",
+        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c",
+        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 0,
+      "a": 7,
       "w": 0
     },
     "week": {
-      "a": 30,
+      "a": 31,
       "w": 2
     },
     "month": {
@@ -5540,11 +5557,6 @@
       "w": 11
     },
     "daily": [
-      {
-        "d": "2026-11-22",
-        "a": 14,
-        "w": 3
-      },
       {
         "d": "2026-11-23",
         "a": 13,
@@ -5688,6 +5700,11 @@
       {
         "d": "2026-12-21",
         "a": 9,
+        "w": 0
+      },
+      {
+        "d": "2026-12-22",
+        "a": 7,
         "w": 0
       }
     ]
