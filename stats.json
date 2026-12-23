@@ -1,5 +1,5 @@
 {
-  "lastTime": 1798004534,
+  "lastTime": 1798047334,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
@@ -4416,9 +4416,15 @@
       "v": 0,
       "d": 0,
       "a": 2
+    },
+    {
+      "t": 1798055522,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1798032605,
+  "updated": 1798055522,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4883,9 +4889,21 @@
     {
       "t": 1797867744,
       "m": "\"Sweet Thang\" by Kaido Roberts wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nPHILIPS PHILIPS S6210, Android 13, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=SaAlNZua_hU"
+    },
+    {
+      "t": 1798047181,
+      "m": "\"Aileyipada (Acoustic)\" by Sunmisola Agbebi wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nTECNO TECNO KJ5, Android 13, Glasswave 0.18.17\nhttps://music.youtube.com/watch?v=MjFMKEx_j4E"
+    },
+    {
+      "t": 1798047299,
+      "m": "\"You Deserve It All\" by Pastor Saki wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nTECNO TECNO KJ5, Android 13, Glasswave 0.18.17\nhttps://music.youtube.com/watch?v=er9KchPldro"
+    },
+    {
+      "t": 1798047334,
+      "m": "\"Holy Forever (Single Version)\" by CeCe Winans wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nTECNO TECNO KJ5, Android 13, Glasswave 0.18.17\nhttps://music.youtube.com/watch?v=VfDgqfkqTi0"
     }
   ],
-  "lastActiveTime": 1798027620,
+  "lastActiveTime": 1798046675,
   "activeIds": {
     "2026-11-18": {
       "w": [
@@ -5553,6 +5571,8 @@
         "1432f961-bccd-4d76-b6ec-e81d74f7783a",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
         "6e949a65-80a1-4177-b071-c7066ee5b105",
+        "7b35404e-f47e-417d-b856-13d2e544ae4f",
+        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c",
         "c4b9e5f5-2762-409c-a124-51e11200371d",
         "f3e92183-1752-4fdf-8eac-37d3029ce17b",
         "fe6f1fee-f981-4544-8d14-f9c482b81c14"
@@ -5564,7 +5584,7 @@
   },
   "active": {
     "today": {
-      "a": 6,
+      "a": 8,
       "w": 1
     },
     "week": {
@@ -5723,7 +5743,7 @@
       },
       {
         "d": "2026-12-23",
-        "a": 6,
+        "a": 8,
         "w": 1
       }
     ]
