@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798055523,
+  "lastTime": 1798070833,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 771
+    "apk": 774
   },
-  "apkTotal": 734,
+  "apkTotal": 737,
   "hours": [
     {
       "t": 1792763089,
@@ -4428,9 +4428,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1798096495,
+      "v": 0,
+      "d": 0,
+      "a": 3
     }
   ],
-  "updated": 1798070832,
+  "updated": 1798096495,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4909,7 +4915,7 @@
       "m": "\"Holy Forever (Single Version)\" by CeCe Winans wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nTECNO TECNO KJ5, Android 13, Glasswave 0.18.17\nhttps://music.youtube.com/watch?v=VfDgqfkqTi0"
     }
   ],
-  "lastActiveTime": 1798046675,
+  "lastActiveTime": 1798095572,
   "activeIds": {
     "2026-11-19": {
       "a": [
@@ -5566,11 +5572,16 @@
       "w": [
         "44413ebe-769e-4160-b36a-b2a927d97a57"
       ]
+    },
+    "2026-12-24": {
+      "a": [
+        "564eab64-238a-40d0-a0ee-869efc244f9c"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 0,
+      "a": 1,
       "w": 0
     },
     "week": {
@@ -5582,11 +5593,6 @@
       "w": 10
     },
     "daily": [
-      {
-        "d": "2026-11-24",
-        "a": 12,
-        "w": 4
-      },
       {
         "d": "2026-11-25",
         "a": 12,
@@ -5731,6 +5737,11 @@
         "d": "2026-12-23",
         "a": 8,
         "w": 1
+      },
+      {
+        "d": "2026-12-24",
+        "a": 1,
+        "w": 0
       }
     ]
   },
