@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798146756,
+  "lastTime": 1798165217,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 781
+    "apk": 782
   },
-  "apkTotal": 744,
+  "apkTotal": 745,
   "hours": [
     {
       "t": 1792763089,
@@ -4452,9 +4452,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798193298,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1798165216,
+  "updated": 1798193298,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4937,7 +4943,7 @@
       "m": "\"Waf-Waf\" by Gil Galliot wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DZEe_1aov_A"
     }
   ],
-  "lastActiveTime": 1798157208,
+  "lastActiveTime": 1798179116,
   "activeIds": {
     "2026-11-20": {
       "w": [
@@ -5598,13 +5604,17 @@
     },
     "2026-12-25": {
       "a": [
-        "564eab64-238a-40d0-a0ee-869efc244f9c"
+        "564eab64-238a-40d0-a0ee-869efc244f9c",
+        "7b35404e-f47e-417d-b856-13d2e544ae4f",
+        "ab4d708d-a44a-406d-8904-9e0f931f1dd3",
+        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c",
+        "c4b9e5f5-2762-409c-a124-51e11200371d"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 1,
+      "a": 5,
       "w": 0
     },
     "week": {
@@ -5763,7 +5773,7 @@
       },
       {
         "d": "2026-12-25",
-        "a": 1,
+        "a": 5,
         "w": 0
       }
     ]
