@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798193298,
+  "lastTime": 1798220100,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 783
+    "apk": 784
   },
-  "apkTotal": 746,
+  "apkTotal": 747,
   "hours": [
     {
       "t": 1792763089,
@@ -4464,9 +4464,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798238459,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1798220099,
+  "updated": 1798238459,
   "failedSongs": [
     {
       "t": 1792854647,
