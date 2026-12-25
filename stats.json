@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798126550,
+  "lastTime": 1798146756,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 780
+    "apk": 781
   },
-  "apkTotal": 743,
+  "apkTotal": 744,
   "hours": [
     {
       "t": 1792763089,
@@ -4446,9 +4446,15 @@
       "v": 0,
       "d": 0,
       "a": 3
+    },
+    {
+      "t": 1798165216,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1798146755,
+  "updated": 1798165216,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4931,25 +4937,8 @@
       "m": "\"Waf-Waf\" by Gil Galliot wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DZEe_1aov_A"
     }
   ],
-  "lastActiveTime": 1798138234,
+  "lastActiveTime": 1798157208,
   "activeIds": {
-    "2026-11-19": {
-      "a": [
-        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
-        "2bca6f8b-eb57-4730-b5a5-cdbc1d1344c6",
-        "4237c1fe-7867-46a1-8101-1cb2d5a4c732",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "7bdc29e8-f952-4e83-84b2-16bd1d6f143e",
-        "894fe25c-89c6-4597-96a5-c84b9051d013",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "bfb5af06-dd5b-4481-8478-bb01f9d0dcda",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
-      ],
-      "w": [
-        "605bc803-fdae-4a29-a0fe-e44314568a78",
-        "d8dfbeea-6046-4a55-beb1-39a0e683240f"
-      ]
-    },
     "2026-11-20": {
       "w": [
         "1acf6e0b-6faa-44ef-aab2-085f9b135094",
@@ -5606,27 +5595,27 @@
       "w": [
         "d8dfbeea-6046-4a55-beb1-39a0e683240f"
       ]
+    },
+    "2026-12-25": {
+      "a": [
+        "564eab64-238a-40d0-a0ee-869efc244f9c"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 11,
-      "w": 1
+      "a": 1,
+      "w": 0
     },
     "week": {
-      "a": 32,
+      "a": 29,
       "w": 2
     },
     "month": {
-      "a": 110,
+      "a": 108,
       "w": 10
     },
     "daily": [
-      {
-        "d": "2026-11-25",
-        "a": 12,
-        "w": 2
-      },
       {
         "d": "2026-11-26",
         "a": 13,
@@ -5771,6 +5760,11 @@
         "d": "2026-12-24",
         "a": 11,
         "w": 1
+      },
+      {
+        "d": "2026-12-25",
+        "a": 1,
+        "w": 0
       }
     ]
   },
