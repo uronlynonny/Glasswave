@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798238461,
+  "lastTime": 1798259534,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 784
+    "apk": 785
   },
-  "apkTotal": 747,
+  "apkTotal": 748,
   "hours": [
     {
       "t": 1792763089,
@@ -4476,9 +4476,15 @@
       "v": 0,
       "d": 0,
       "a": 0
+    },
+    {
+      "t": 1798277972,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1798253483,
+  "updated": 1798277972,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4959,9 +4965,29 @@
     {
       "t": 1798106989,
       "m": "\"Waf-Waf\" by Gil Galliot wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DZEe_1aov_A"
+    },
+    {
+      "t": 1798259380,
+      "m": "\"Forever is Your Throne\" by Loveworld Singers wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=MBBteX0p5Po"
+    },
+    {
+      "t": 1798259454,
+      "m": "\"God Of All Ages\" by Loveworld Singers, Pastor Chris wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=_IWp2PDoYOQ"
+    },
+    {
+      "t": 1798259480,
+      "m": "\"Aanu Ni\" by BisiManuel wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=vCgsQiQu7Sg"
+    },
+    {
+      "t": 1798259506,
+      "m": "\"Christ Our Lord\" by Loveworld Singers, Pastor Chris wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=m-l46S7aNME"
+    },
+    {
+      "t": 1798259534,
+      "m": "\"Fully God Fully Man\" by Loveworld Singers, Pastor Chris wouldn't play (tried 1 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nContentNotAvailableException: Got error UNPLAYABLE: \"This video is not available\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=IgmX9xGHYjs"
     }
   ],
-  "lastActiveTime": 1798244119,
+  "lastActiveTime": 1798268858,
   "activeIds": {
     "2026-11-21": {
       "a": [
@@ -5606,22 +5632,26 @@
     },
     "2026-12-26": {
       "a": [
+        "4644343a-d186-4906-961b-cfc2d6d28c87",
+        "4f309ad2-8c74-4ed1-839f-e0dbbc75ec78",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c"
+        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c",
+        "c4b9e5f5-2762-409c-a124-51e11200371d",
+        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 2,
+      "a": 6,
       "w": 0
     },
     "week": {
-      "a": 24,
+      "a": 26,
       "w": 2
     },
     "month": {
-      "a": 104,
+      "a": 106,
       "w": 10
     },
     "daily": [
@@ -5772,7 +5802,7 @@
       },
       {
         "d": "2026-12-26",
-        "a": 2,
+        "a": 6,
         "w": 0
       }
     ]
