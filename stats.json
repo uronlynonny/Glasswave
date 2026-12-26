@@ -1,5 +1,5 @@
 {
-  "lastTime": 1798220100,
+  "lastTime": 1798238461,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
@@ -4470,9 +4470,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798253483,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1798238459,
+  "updated": 1798253483,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -4955,35 +4961,8 @@
       "m": "\"Waf-Waf\" by Gil Galliot wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: No playable audio found\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=DZEe_1aov_A"
     }
   ],
-  "lastActiveTime": 1798215982,
+  "lastActiveTime": 1798244119,
   "activeIds": {
-    "2026-11-20": {
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "5314926c-62ca-4c50-98d6-e2455e0df570",
-        "605bc803-fdae-4a29-a0fe-e44314568a78",
-        "d58a7cb4-14e2-4a50-854c-4cc6d07a711e",
-        "d8dfbeea-6046-4a55-beb1-39a0e683240f"
-      ],
-      "a": [
-        "1432f961-bccd-4d76-b6ec-e81d74f7783a",
-        "184148ec-8bf5-4b8c-b520-34b852ae7a56",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "5429ab51-c54a-4d18-b15e-3230a6a724b2",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "867dafdb-7380-46b2-b3c1-053fc99ac409",
-        "9be0a00e-16c3-4cc1-9d83-2556ce916616",
-        "9eca4f31-9444-4f04-9efb-ef119d06f154",
-        "a5ff1731-9c61-48f1-932d-44fda8027eb1",
-        "b3c18f03-67ed-409c-9931-01e1d40f1be6",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "b819ac77-120f-40ea-a123-8e5a91cce8cf",
-        "c4626300-15d6-4cc6-91b5-beaa11b615ee",
-        "c4b9e5f5-2762-409c-a124-51e11200371d",
-        "de20b555-8482-4b3b-b1fa-32a3953d7ce2",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
-      ]
-    },
     "2026-11-21": {
       "a": [
         "0dbcf4e7-d233-4521-bfd9-8768aacd0d3d",
@@ -5624,27 +5603,28 @@
         "f26e3a11-ef03-4fea-a5bd-bda93da47da3",
         "fe6f1fee-f981-4544-8d14-f9c482b81c14"
       ]
+    },
+    "2026-12-26": {
+      "a": [
+        "564eab64-238a-40d0-a0ee-869efc244f9c",
+        "b9f45208-3cbc-428e-97f4-e94b3d1d5d0c"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 7,
+      "a": 2,
       "w": 0
     },
     "week": {
-      "a": 29,
+      "a": 24,
       "w": 2
     },
     "month": {
-      "a": 108,
+      "a": 104,
       "w": 10
     },
     "daily": [
-      {
-        "d": "2026-11-26",
-        "a": 13,
-        "w": 4
-      },
       {
         "d": "2026-11-27",
         "a": 10,
@@ -5788,6 +5768,11 @@
       {
         "d": "2026-12-25",
         "a": 7,
+        "w": 0
+      },
+      {
+        "d": "2026-12-26",
+        "a": 2,
         "w": 0
       }
     ]
