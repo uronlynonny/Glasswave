@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798354698,
+  "lastTime": 1798381291,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 794
+    "apk": 795
   },
-  "apkTotal": 757,
+  "apkTotal": 758,
   "hours": [
     {
       "t": 1792763089,
@@ -4512,9 +4512,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798399984,
+      "v": 0,
+      "d": 0,
+      "a": 1
     }
   ],
-  "updated": 1798381289,
+  "updated": 1798399984,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -5017,7 +5023,7 @@
       "m": "\"Fully God Fully Man\" by Loveworld Singers, Pastor Chris wouldn't play (tried 1 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nContentNotAvailableException: Got error UNPLAYABLE: \"This video is not available\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=IgmX9xGHYjs"
     }
   ],
-  "lastActiveTime": 1798367884,
+  "lastActiveTime": 1798383183,
   "activeIds": {
     "2026-11-22": {
       "a": [
@@ -5662,21 +5668,22 @@
         "6f8c1cdd-d5cd-4000-a0b9-43cab313ae9e",
         "78bdf027-3b17-4dde-8372-a8b93bfd74a3",
         "8a32c02f-e5ff-4aaa-8ca5-c51b5d10128f",
+        "ae13e3e8-5fb1-4d79-9ee8-44f0565803be",
         "fe6f1fee-f981-4544-8d14-f9c482b81c14"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 7,
+      "a": 8,
       "w": 0
     },
     "week": {
-      "a": 29,
+      "a": 30,
       "w": 2
     },
     "month": {
-      "a": 109,
+      "a": 110,
       "w": 9
     },
     "daily": [
@@ -5827,7 +5834,7 @@
       },
       {
         "d": "2026-12-27",
-        "a": 7,
+        "a": 8,
         "w": 0
       }
     ]
