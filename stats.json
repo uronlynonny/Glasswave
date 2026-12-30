@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798601023,
+  "lastTime": 1798630968,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 814
+    "apk": 818
   },
-  "apkTotal": 777,
+  "apkTotal": 781,
   "hours": [
     {
       "t": 1792763089,
@@ -4572,9 +4572,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798658389,
+      "v": 0,
+      "d": 0,
+      "a": 4
     }
   ],
-  "updated": 1798630967,
+  "updated": 1798658389,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -5077,7 +5083,7 @@
       "m": "\"Fully God Fully Man\" by Loveworld Singers, Pastor Chris wouldn't play (tried 1 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nContentNotAvailableException: Got error UNPLAYABLE: \"This video is not available\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=IgmX9xGHYjs"
     }
   ],
-  "lastActiveTime": 1798626912,
+  "lastActiveTime": 1798652495,
   "activeIds": {
     "2026-11-25": {
       "a": [
@@ -5689,26 +5695,31 @@
     },
     "2026-12-30": {
       "a": [
+        "22f96992-2839-49ac-bebd-4b7b69282467",
+        "25988277-32d1-4825-b6e5-f5c1ebabd066",
         "30fa3923-a2d1-4151-808d-1ff9f302bd22",
+        "44ecbe84-b346-4329-a0d9-601f15652210",
         "4f309ad2-8c74-4ed1-839f-e0dbbc75ec78",
+        "5224f09f-fbc4-4885-96cf-e2e09eaa9e99",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
         "8573979e-f1a4-4db1-aefb-e282d072b2f4",
         "c7a934e9-1c18-4edf-8c8c-ff3e84226935",
-        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b"
+        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "db8a2dcf-1956-45be-89a6-5b02f9c6e23b"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 6,
+      "a": 11,
       "w": 0
     },
     "week": {
-      "a": 36,
+      "a": 40,
       "w": 1
     },
     "month": {
-      "a": 108,
+      "a": 110,
       "w": 9
     },
     "daily": [
@@ -5859,7 +5870,7 @@
       },
       {
         "d": "2026-12-30",
-        "a": 6,
+        "a": 11,
         "w": 0
       }
     ]
