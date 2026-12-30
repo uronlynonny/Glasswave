@@ -1,5 +1,5 @@
 {
-  "lastTime": 1798561440,
+  "lastTime": 1798583933,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
@@ -4560,9 +4560,15 @@
       "v": 0,
       "d": 0,
       "a": 3
+    },
+    {
+      "t": 1798601022,
+      "v": 0,
+      "d": 0,
+      "a": 0
     }
   ],
-  "updated": 1798583931,
+  "updated": 1798601022,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -5065,30 +5071,8 @@
       "m": "\"Fully God Fully Man\" by Loveworld Singers, Pastor Chris wouldn't play (tried 1 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nContentNotAvailableException: Got error UNPLAYABLE: \"This video is not available\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=IgmX9xGHYjs"
     }
   ],
-  "lastActiveTime": 1798564145,
+  "lastActiveTime": 1798597471,
   "activeIds": {
-    "2026-11-24": {
-      "a": [
-        "184148ec-8bf5-4b8c-b520-34b852ae7a56",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "6e949a65-80a1-4177-b071-c7066ee5b105",
-        "9e340ea9-83bd-46d7-959c-e544e253ec9e",
-        "add87971-d94f-4925-8455-91396ecaf842",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "bdc2bcc9-bd26-45e5-b2ff-ac38d998afff",
-        "c4626300-15d6-4cc6-91b5-beaa11b615ee",
-        "c4b9e5f5-2762-409c-a124-51e11200371d",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3",
-        "f69ee672-88f3-47e2-985c-f866335a89f2"
-      ],
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "79872ad8-4029-467a-ad9f-d809f82e2444",
-        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
-        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
-      ]
-    },
     "2026-11-25": {
       "a": [
         "12eb59e5-62aa-40ac-bc7d-f146ab2df32e",
@@ -5696,27 +5680,27 @@
         "c7a934e9-1c18-4edf-8c8c-ff3e84226935",
         "ff39ec03-5a5c-4d1f-8363-aa5292aa0634"
       ]
+    },
+    "2026-12-30": {
+      "a": [
+        "4f309ad2-8c74-4ed1-839f-e0dbbc75ec78"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 10,
+      "a": 1,
       "w": 0
     },
     "week": {
-      "a": 37,
-      "w": 2
+      "a": 35,
+      "w": 1
     },
     "month": {
-      "a": 111,
+      "a": 107,
       "w": 9
     },
     "daily": [
-      {
-        "d": "2026-11-30",
-        "a": 13,
-        "w": 2
-      },
       {
         "d": "2026-12-01",
         "a": 7,
@@ -5860,6 +5844,11 @@
       {
         "d": "2026-12-29",
         "a": 10,
+        "w": 0
+      },
+      {
+        "d": "2026-12-30",
+        "a": 1,
         "w": 0
       }
     ]
