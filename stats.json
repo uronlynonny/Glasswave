@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798733621,
+  "lastTime": 1798756475,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 825
+    "apk": 827
   },
-  "apkTotal": 788,
+  "apkTotal": 790,
   "hours": [
     {
       "t": 1792763089,
@@ -4602,9 +4602,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798774856,
+      "v": 0,
+      "d": 0,
+      "a": 2
     }
   ],
-  "updated": 1798756474,
+  "updated": 1798774856,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -5107,31 +5113,8 @@
       "m": "\"Fully God Fully Man\" by Loveworld Singers, Pastor Chris wouldn't play (tried 1 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nContentNotAvailableException: Got error UNPLAYABLE: \"This video is not available\"\n\nXiaomi 22120RN86G, Android 14, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=IgmX9xGHYjs"
     }
   ],
-  "lastActiveTime": 1798740541,
+  "lastActiveTime": 1798770583,
   "activeIds": {
-    "2026-11-26": {
-      "a": [
-        "12eb59e5-62aa-40ac-bc7d-f146ab2df32e",
-        "184148ec-8bf5-4b8c-b520-34b852ae7a56",
-        "36d58cc1-c393-490b-9440-241580552d0a",
-        "564eab64-238a-40d0-a0ee-869efc244f9c",
-        "600004b6-23f9-4905-a41a-37fc8a6db0dc",
-        "8573979e-f1a4-4db1-aefb-e282d072b2f4",
-        "9e340ea9-83bd-46d7-959c-e544e253ec9e",
-        "b40577e8-17f8-4460-839e-0cef28e7acc4",
-        "c3a91105-b7c7-413a-85f1-fb8481e7736e",
-        "c4b9e5f5-2762-409c-a124-51e11200371d",
-        "cf47fa68-12cc-428c-b658-36de9948affb",
-        "dc1deb64-75ee-426a-b88b-effee2f0025c",
-        "f26e3a11-ef03-4fea-a5bd-bda93da47da3"
-      ],
-      "w": [
-        "1acf6e0b-6faa-44ef-aab2-085f9b135094",
-        "44413ebe-769e-4160-b36a-b2a927d97a57",
-        "7e1f835a-166e-4035-ab5f-9e99dbfa1633",
-        "ff5e4c03-6f4b-4aaf-9481-52797777d6ff"
-      ]
-    },
     "2026-11-27": {
       "a": [
         "184148ec-8bf5-4b8c-b520-34b852ae7a56",
@@ -5728,27 +5711,32 @@
         "ea0152cc-48c4-40f5-a8c3-ef7e0b70faa5",
         "f1a0c2b3-af52-4442-af9f-b96e7bdd4861"
       ]
+    },
+    "2027-01-01": {
+      "a": [
+        "097516e2-f9c5-495f-9855-a839f73657b7",
+        "11edc762-c259-43a1-85d6-7573b29a40cf",
+        "401b9ce7-f61d-408e-ad9e-09a614b8d2f9",
+        "459ac217-4f7a-4d8d-b843-cbd53d5f3e93",
+        "a26d62da-ad89-445d-8cd9-109937ef04c2",
+        "bb4fd6d4-302a-4ffa-9110-952a55c64bec"
+      ]
     }
   },
   "active": {
     "today": {
-      "a": 10,
+      "a": 6,
       "w": 0
     },
     "week": {
-      "a": 42,
+      "a": 47,
       "w": 0
     },
     "month": {
-      "a": 113,
+      "a": 119,
       "w": 9
     },
     "daily": [
-      {
-        "d": "2026-12-02",
-        "a": 5,
-        "w": 2
-      },
       {
         "d": "2026-12-03",
         "a": 7,
@@ -5892,6 +5880,11 @@
       {
         "d": "2026-12-31",
         "a": 10,
+        "w": 0
+      },
+      {
+        "d": "2027-01-01",
+        "a": 6,
         "w": 0
       }
     ]
