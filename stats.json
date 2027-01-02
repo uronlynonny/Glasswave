@@ -1,11 +1,11 @@
 {
-  "lastTime": 1798854839,
+  "lastTime": 1798880262,
   "totals": {
     "visits": 226,
     "siteDownloads": 81,
-    "apk": 830
+    "apk": 835
   },
-  "apkTotal": 793,
+  "apkTotal": 798,
   "hours": [
     {
       "t": 1792763089,
@@ -4632,9 +4632,15 @@
       "v": 0,
       "d": 0,
       "a": 1
+    },
+    {
+      "t": 1798905902,
+      "v": 0,
+      "d": 0,
+      "a": 5
     }
   ],
-  "updated": 1798880261,
+  "updated": 1798905902,
   "failedSongs": [
     {
       "t": 1792854647,
@@ -5145,7 +5151,7 @@
       "m": "\"B4 B4\" by Davido, Mayorkun wouldn't play (tried 4 times).\nERROR_CODE_IO_UNSPECIFIED\nIOException: YouTube lookup failed\nSignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: \"Sign in to confirm that you're not a bot\"\n\nXiaomi 2405CRPFDG, Android 16, Glasswave 0.18.43\nhttps://music.youtube.com/watch?v=mkwzDRN6Yxk"
     }
   ],
-  "lastActiveTime": 1798864941,
+  "lastActiveTime": 1798891281,
   "activeIds": {
     "2026-11-28": {
       "a": [
@@ -5745,22 +5751,25 @@
       "a": [
         "4f309ad2-8c74-4ed1-839f-e0dbbc75ec78",
         "564eab64-238a-40d0-a0ee-869efc244f9c",
+        "7aba9bcc-0aaa-4552-bb96-92c42d674b70",
         "b6b60768-f490-4bfa-ae25-506a792bd41f",
-        "ca30977e-e892-48f1-afe4-4845e274eabe"
+        "ca30977e-e892-48f1-afe4-4845e274eabe",
+        "daec7dd2-30fd-4a9d-93f1-3d7887663a5b",
+        "e7f9e33f-324d-49b9-a80f-69c1914e8c2e"
       ]
     }
   },
   "active": {
     "today": {
-      "a": 4,
+      "a": 7,
       "w": 0
     },
     "week": {
-      "a": 45,
+      "a": 47,
       "w": 0
     },
     "month": {
-      "a": 121,
+      "a": 122,
       "w": 9
     },
     "daily": [
@@ -5911,7 +5920,7 @@
       },
       {
         "d": "2027-01-02",
-        "a": 4,
+        "a": 7,
         "w": 0
       }
     ]
